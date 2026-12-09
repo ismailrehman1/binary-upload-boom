@@ -2,6 +2,8 @@
 
 A small social network in the Instagram shape. Sign up, build a profile, post photos with captions, scroll the feed, and like what other people put up. This is the starter build I am extending in class while we move into apps with several related collections, users, posts, and next, comments.
 
+**Live demo:** https://binary-upload-boom-ismail.onrender.com
+
 ## What it does
 
 - Sign up and log in with Passport local auth, sessions stored in MongoDB
